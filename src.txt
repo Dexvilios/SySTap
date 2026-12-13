@@ -1,2 +1,3 @@
 https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/sstp.txt
 https://raw.githubusercontent.com/439949562/vpngate-lite/refs/heads/main/out/nodes.txt
+https://raw.githubusercontent.com/wgworldpy/vpngate-lite/refs/heads/main/out/nodes.txt
