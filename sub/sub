@@ -121,7 +121,7 @@ sstp://vpn:vpn@vpn777651061.opengw.net:1326#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI
 sstp://vpn:vpn@vpn313136357.opengw.net:1253#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%23100%20D-E
 sstp://vpn:vpn@vpn544035541.opengw.net:1500#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Kintetsu%20Cable%20%20%23101%20D-E
 sstp://vpn:vpn@vpn893856919.opengw.net:1547#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Kintetsu%20Cable%20%20%23102%20D-E
-sstp://vpn:vpn@vpn480.opengw.net:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Internet%20Initia%20%23103%20D-E
+sstp://vpn:vpn@vpn480.opengw.net:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20ARTERIA%20Network%20%23103%20D-E
 sstp://vpn:vpn@vpn825915245.opengw.net:1545#%F0%9F%87%AF%F0%9F%87%B5%20JP%20NTT%20DOCOMO%20BUSI%20%23104%20D-E
 sstp://vpn:vpn@vpn899099843.opengw.net:1511#%F0%9F%87%AF%F0%9F%87%B5%20JP%20NTT%20DOCOMO%20BUSI%20%23105%20D-E
 sstp://vpn:vpn@vpn486662942.opengw.net:1730#%F0%9F%87%AF%F0%9F%87%B5%20JP%20NTT%20DOCOMO%20BUSI%20%23106%20D-E
@@ -477,7 +477,7 @@ sstp://vpn:vpn@vpn793900501.opengw.net:1387#%F0%9F%87%BA%F0%9F%87%B8%20US%20Metr
 sstp://vpn:vpn@vpn993748122.opengw.net:1564#%F0%9F%87%BA%F0%9F%87%B8%20US%20WideOpenWest%20Fi%20%2315%20D-E
 sstp://vpn:vpn@vpn562993494.opengw.net:1343#%F0%9F%87%BA%F0%9F%87%B8%20US%20Wholesail%20netwo%20%2316%20D-E
 sstp://vpn:vpn@vpn924983651.opengw.net:1442#%F0%9F%87%BA%F0%9F%87%B8%20US%20Wholesail%20netwo%20%2317%20D-E
-sstp://vpn:vpn@vpn354406831.opengw.net:1783#%F0%9F%87%BB%F0%9F%87%B3%20VN%20FPT%20Telecom%20Com%20%231%20D-E
+sstp://vpn:vpn@vpn354406831.opengw.net:1783#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Cloudflare%20%231%20D-E
 sstp://vpn:vpn@vpn923730258.opengw.net:1343#%F0%9F%87%BB%F0%9F%87%B3%20VN%20FPT%20Telecom%20Com%20%232%20D-E
 sstp://vpn:vpn@vpn178239969.opengw.net:1634#%F0%9F%87%BB%F0%9F%87%B3%20VN%20FPT%20Telecom%20Com%20%233%20D-E
 sstp://vpn:vpn@vpn809278086.opengw.net:1356#%F0%9F%87%BB%F0%9F%87%B3%20VN%20FPT%20Telecom%20Com%20%234%20D-E
