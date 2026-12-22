@@ -13,7 +13,7 @@ sstp://vpn:vpn@vpn491348575.opengw.net:1697#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Shaw
 sstp://vpn:vpn@vpn396939205.opengw.net:1797#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Videotron%20Ltee%20%236%20D-E
 sstp://vpn:vpn@vpn174985517.opengw.net:1858#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Aire%20Networks%20D%20%231%20D-E
 sstp://vpn:vpn@snmarron.opengw.net:992#%F0%9F%87%AB%F0%9F%87%B7%20FR%20ADISTA%20SAS%20%231%20D-E
-sstp://vpn:vpn@vpn513500594.opengw.net:1291#%F0%9F%87%AE%F0%9F%87%A9%20ID%20PT%20Cyberindo%20Ad%20%231%20D-E
+sstp://vpn:vpn@vpn513500594.opengw.net:1291#%F0%9F%87%AE%F0%9F%87%A9%20ID%20INDOSAT%20Interne%20%231%20D-E
 sstp://vpn:vpn@vpn553682114.opengw.net:1550#%F0%9F%87%AE%F0%9F%87%A9%20ID%20Linknet-Fastnet%20%232%20D-E
 sstp://vpn:vpn@intranet-bpkskaboki.opengw.net#%F0%9F%87%AE%F0%9F%87%A9%20ID%20PT%20Telekomunika%20%233%20D-E
 sstp://vpn:vpn@vpn929411652.opengw.net:1612#%F0%9F%87%AE%F0%9F%87%B3%20IN%20Hathway%20IP%20Over%20%231%20D-E
@@ -67,7 +67,7 @@ sstp://vpn:vpn@vpn176028958.opengw.net:1756#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM
 sstp://vpn:vpn@vpn275519280.opengw.net:1897#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM%20Co.%20%2346%20D-E
 sstp://vpn:vpn@vpn911056332.opengw.net:1220#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM%20Co.%20%2347%20D-E
 sstp://vpn:vpn@vpn564776824.opengw.net:1987#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM%20Co.%20%2348%20D-E
-sstp://vpn:vpn@vpn907463033.opengw.net:1327#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM%20Co.%20%2349%20D-E
+sstp://vpn:vpn@vpn907463033.opengw.net:1327#%F0%9F%87%AF%F0%9F%87%B5%20JP%20SoftBank%20%2349%20D-E
 sstp://vpn:vpn@vpn131624878.opengw.net:1244#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM%20Co.%20%2350%20D-E
 sstp://vpn:vpn@vpn778963836.opengw.net:1678#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM%20Co.%20%2351%20D-E
 sstp://vpn:vpn@vpn718496341.opengw.net:1625#%F0%9F%87%AF%F0%9F%87%B5%20JP%20JCOM%20Co.%20%2352%20D-E
@@ -365,7 +365,7 @@ sstp://vpn:vpn@vpn774482453.opengw.net:995#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea
 sstp://vpn:vpn@vpn886191021.opengw.net:1814#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%23126%20D-E
 sstp://vpn:vpn@vpn490646352.opengw.net:995#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%23127%20D-E
 sstp://vpn:vpn@vpn302973296.opengw.net:1333#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%23128%20D-E
-sstp://vpn:vpn@vpn368694634.opengw.net:1545#%F0%9F%87%B0%F0%9F%87%B7%20KR%20SK%20Broadband%20Co%20%23129%20D-E
+sstp://vpn:vpn@vpn368694634.opengw.net:1545#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%23129%20D-E
 sstp://vpn:vpn@vpn801841079.opengw.net:1627#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%23130%20D-E
 sstp://vpn:vpn@vpn757870457.opengw.net:1947#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%23131%20D-E
 sstp://vpn:vpn@vpn789825960.opengw.net:995#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%23132%20D-E
